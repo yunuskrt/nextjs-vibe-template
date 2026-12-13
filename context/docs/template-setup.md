@@ -3,6 +3,7 @@
 > **Repository:** `nextjs-vibe-template`
 > **Description:** Next.js starter template with a spec-driven Coding Agent workflow
 > **Primary environment:** Claude Code · **Methodology:** Spec-Driven Development
+> **Built against:** Next.js 16.5.1, React 19.3.1, TypeScript 5.9.3, Tailwind CSS 4.3.3, ESLint 10.17.0, Prettier 3.10.2, Vitest 5.1.2 (2026-12-13).
 
 This guide explains how this template is designed and how to build it from scratch. A project cloned from the template follows its README, fills the context skeletons and starts a Spec-Driven Claude Code workflow on day one.
 
